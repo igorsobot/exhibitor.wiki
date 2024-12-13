@@ -1,5 +1,5 @@
 # Cloning the Wiki
-You can clone you GitHub Wiki as git repository, simply use:
+You can cloneGitHub Wiki as git repository, simply use:
 
 `git clone git@github.com:YOUR_GITHUB_USERNAME/YOUR_PROJECT_NAME.wiki.git`
 
