@@ -1,0 +1,26 @@
+Exhibitor can be integrated into an existing application or you can build an extended application around it. Use the <code>exhibitor-core</code> artifact for this.
+
+h3. JAX-RS Implementation
+
+You need to choose a JAX-RS implementation. The industry standard is Jersey however Exhibitor is compatible with any implementation. 
+
+h3. Container
+
+Exhibitor must be part of a Java Web Application Container. Some common containers are:
+* Tomcat
+* Jetty
+* JBoss
+
+h3. Custom Styling
+
+*NOTE this is currently broken with the latest themeroller until Exhibitor is updated*
+
+Alternate colors are supported for the UI. The builtin choices are red and black. You can also provide your own version:
+
+# Download [[http://jqueryui.com/resources/download/jquery-ui-themes-1.8.16.zip]] 
+# Pick a theme (customizing if you like)
+# From the theme directory move the following directory and file to your classpath/source tree as "com/netflix/exhibitor/core/ui/css/jquery/custom"
+** images directory
+** jquery-ui.css
+# Rename the css file to "jquery-ui.custom.css"
+# Pass "custom" as the JQueryStyle value when initializing Exhibitor
